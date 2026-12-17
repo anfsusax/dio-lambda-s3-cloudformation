@@ -61,6 +61,8 @@ Resposta (opcionalmente transformada) ao aplicativo
 ├── README.md
 ├── docs/
 │   └── anotacoes.md
+├── cpf-validator-azure-functions/
+│   └── README.md
 └── ice-cream-sales-ml/
     └── README.md
 ```
@@ -189,11 +191,16 @@ Depois de assistir às aulas e completar as anotações com sua experiência rea
    uma pasta `images/`.
 4. Envie o link do repositório na plataforma DIO com uma breve descrição.
 
-## Outro projeto DIO
+## Outros projetos DIO
 
 O subdiretório [`ice-cream-sales-ml/`](ice-cream-sales-ml/README.md) contém um
 projeto independente de regressão para previsão de vendas de sorvete, com
 treinamento em Python, registro MLflow e API de inferência.
+
+O subdiretório
+[`cpf-validator-azure-functions/`](cpf-validator-azure-functions/README.md)
+contém um microsserviço HTTP para validação estrutural de CPF com Azure
+Functions.
 
 ## Referências
 
