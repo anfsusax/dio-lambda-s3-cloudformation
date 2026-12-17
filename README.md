@@ -59,8 +59,10 @@ Resposta (opcionalmente transformada) ao aplicativo
 ```text
 .
 ├── README.md
-└── docs/
-    └── anotacoes.md
+├── docs/
+│   └── anotacoes.md
+└── ice-cream-sales-ml/
+    └── README.md
 ```
 
 O template e os exemplos de função são mantidos no
@@ -186,6 +188,12 @@ Depois de assistir às aulas e completar as anotações com sua experiência rea
 3. Se adicionar capturas de tela, remova informações sensíveis e organize-as em
    uma pasta `images/`.
 4. Envie o link do repositório na plataforma DIO com uma breve descrição.
+
+## Outro projeto DIO
+
+O subdiretório [`ice-cream-sales-ml/`](ice-cream-sales-ml/README.md) contém um
+projeto independente de regressão para previsão de vendas de sorvete, com
+treinamento em Python, registro MLflow e API de inferência.
 
 ## Referências
 
