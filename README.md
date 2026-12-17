@@ -61,6 +61,9 @@ Resposta (opcionalmente transformada) ao aplicativo
 ├── README.md
 ├── docs/
 │   └── anotacoes.md
+├── trilha-net-banco-de-dados-desafio/
+│   ├── README.md
+│   └── consultas.sql
 ├── cpf-validator-azure-functions/
 │   └── README.md
 └── ice-cream-sales-ml/
@@ -192,6 +195,10 @@ Depois de assistir às aulas e completar as anotações com sua experiência rea
 4. Envie o link do repositório na plataforma DIO com uma breve descrição.
 
 ## Outros projetos DIO
+
+O subdiretório
+[`trilha-net-banco-de-dados-desafio/`](trilha-net-banco-de-dados-desafio/README.md)
+contém as 12 consultas SQL do desafio de banco de dados da trilha .NET.
 
 O subdiretório [`ice-cream-sales-ml/`](ice-cream-sales-ml/README.md) contém um
 projeto independente de regressão para previsão de vendas de sorvete, com
